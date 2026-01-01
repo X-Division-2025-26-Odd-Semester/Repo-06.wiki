@@ -51,9 +51,7 @@ Car
 
 |Sl.no| Part Name| Name of the materials| Specification| Qty| 
 |-----|-------------------|----------------------|--------------|-----|
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 Sl. No. | Part Name / drawing | Material used to make the part | Specification | Qty
 -- | -- | -- | -- | --
 1 | conveyor | studs | 20cm,6mm | 8
@@ -74,9 +72,6 @@ Sl. No. | Part Name / drawing | Material used to make the part | Specification |
 16 |   | nylon silver pipe | 6mm,40mm | 4
 17 |   | fevikwik |   | 1
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 
