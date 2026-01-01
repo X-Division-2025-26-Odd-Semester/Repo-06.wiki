@@ -49,16 +49,32 @@ Car
 
 |Sl.no| Part Name| Name of the materials| Specification| Qty| 
 |-----|-------------------|----------------------|--------------|-----|
-|1| DC Motor| hobby dc motor| 3.6 volts|1|
-|2| Conveyer Belt| Rubber sheet| 40cm * 20cm|1|
-|3| Belt Pulley| carboard| 5cm|2|
-|4| Wheels| toy/cardboard | 2-3cm|9|
-|5| FSR Sensor| fsr thin film| 15cm|1|
-|6| Motion Sensor| IR proximity |-|1|
-|7| TDFI Display|I2c TFT| 240cm*320cm|1|
-|8| Acrylic sheet| 2mm|20cm*15cm |1|
-|9| Cardboard| corrugated cardboard| 30cm*50cm|1|
-|10| scoreboard| carboard| 20cm*15cm|1|
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Sl. No. | Part Name / drawing | Material used to make the part | Specification | Qty
+-- | -- | -- | -- | --
+1 | conveyor | studs | 20cm,6mm | 8
+2 |   | acrylic sheet | 40cmX20cm | 2
+3 |   | nylon rod | 20cm,20mm | 4
+4 |   | nuts | 6mm | 12
+5 |   | nylon rod | 20cm,16mm | 1
+6 |   | studs | 22cm,6mm | 5
+7 |   | studs | 30cm,6mm | 1
+8 |   | studs | 10cm,16mm | 2
+9 |   | nuts | 6mm | 16
+10 |   | foam sheet | 8mm | 1
+11 |   | nuts | 6mm | 8
+12 |   | fevikwik |   | 1
+13 |   | nuts and bolts | 60mm,4mm | 8
+14 | slider | nuts and bolts | 20mm,3mm | 3
+15 |   | nylon silver pipe | 6mm,20mm | 2
+16 |   | nylon silver pipe | 6mm,40mm | 4
+17 |   | fevikwik |   | 1
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
