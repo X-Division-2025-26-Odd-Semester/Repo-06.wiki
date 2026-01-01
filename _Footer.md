@@ -38,35 +38,45 @@ Car
 
 6.3 Circuit Diagram
 
-![WhatsApp Image 2025-12-02 at 1 21 53 PM ](https://github.com/user-attachments/assets/560233ee-ef96-4877-bf17-cf88208d3142)
+<img width="1325" height="729" alt="image" src="https://github.com/user-attachments/assets/df371fab-a5d9-4c5a-8c5b-145d809c0817" />
+
 
 6.4 Flow Chart 
 
-![WhatsApp Image 2025-12-02 at 2 29 00 PM](https://github.com/user-attachments/assets/2cb68406-dfc6-47e7-a393-fe75084c5783)
+<img width="955" height="931" alt="image" src="https://github.com/user-attachments/assets/26e2ca54-2676-4302-b653-0737bc6ff52b" />
+
 
 6.5 Bill of Materials
 
 
 |Sl.no| Part Name| Name of the materials| Specification| Qty| 
 |-----|-------------------|----------------------|--------------|-----|
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Sl. No. | Part Name / drawing | Material used to make the part | Specification | Qty
 -- | -- | -- | -- | --
-1 | conveyor | studs | 20cm,6mm | 8 |
-2 |   | acrylic sheet | 40cmX20cm | 2 |
-3 |   | nylon rod | 20cm,20mm | 4 |
-4 |   | nuts | 6mm | 12 |
-5 |   | nylon rod | 20cm,16mm | 1 |
-6 |   | studs | 22cm,6mm | 5 |
-7 |   | studs | 30cm,6mm | 1 |
-8 |   | studs | 10cm,16mm | 2 |
-9 |   | nuts | 6mm | 16 |
-10 |   | foam sheet | 8mm | 1 |
-11 |   | nuts | 6mm | 8 |
-12 |   | fevikwik |   | 1 |
-13 |   | nuts and bolts | 60mm,4mm | 8 |
-14 | slider | nuts and bolts | 20mm,3mm | 3 |
-15 |   | nylon silver pipe | 6mm,20mm | 2 |
-16 |   | nylon silver pipe | 6mm,40mm | 4 |
-17 |   | fevikwik |   | 1 |
+1 | conveyor | studs | 20cm,6mm | 8
+2 |   | acrylic sheet | 40cmX20cm | 2
+3 |   | nylon rod | 20cm,20mm | 4
+4 |   | nuts | 6mm | 12
+5 |   | nylon rod | 20cm,16mm | 1
+6 |   | studs | 22cm,6mm | 5
+7 |   | studs | 30cm,6mm | 1
+8 |   | studs | 10cm,16mm | 2
+9 |   | nuts | 6mm | 16
+10 |   | foam sheet | 8mm | 1
+11 |   | nuts | 6mm | 8
+12 |   | fevikwik |   | 1
+13 |   | nuts and bolts | 60mm,4mm | 8
+14 | slider | nuts and bolts | 20mm,3mm | 3
+15 |   | nylon silver pipe | 6mm,20mm | 2
+16 |   | nylon silver pipe | 6mm,40mm | 4
+17 |   | fevikwik |   | 1
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
