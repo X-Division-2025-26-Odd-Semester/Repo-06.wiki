@@ -46,6 +46,8 @@ Conveyer Belt
 Car 
 
 ![WhatsApp Image 2025-12-02 at 1 21 25 PM](https://github.com/user-attachments/assets/3a5d351c-c6fe-4b2e-96f2-921840cb34bd)
+3d model
+<img width="1556" height="886" alt="image" src="https://github.com/user-attachments/assets/60515bf3-b162-4428-b4fd-6c6087495bf2" />
 
 6.3 Circuit Diagram
 
