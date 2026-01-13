@@ -1,14 +1,6 @@
 6.1 2D Sketches of all parts
 
-Rectangular Box
-
-![WhatsApp Image 2025-12-02 at 1 06 31 PM](https://github.com/user-attachments/assets/e3a80895-280f-41d5-933f-054a4890f1f6)
-
-DC motor
-
-![WhatsApp Image 2025-12-02 at 1 06 30 PM (1)](https://github.com/user-attachments/assets/427972b9-bc43-48ec-bea6-2a6dea68fa3e)
-
-Wheels attached to sticks6.1 2D Sketches of all parts
+Wheels attached to sticks6.1 2D Sketches of all part
 
 Rectangular Box
 
