@@ -18,6 +18,8 @@ Wheels attached to sticks
 Conveyer belt
 
 ![WhatsApp Image 2025-12-02 at 1 06 30 PM (3)](https://github.com/user-attachments/assets/89742a97-8134-40ef-8075-37a2c096cf35)
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/fade331a-d1a0-4ea5-880b-259be24f0d25" />
+
 
 6.2 3D Modelling
 
