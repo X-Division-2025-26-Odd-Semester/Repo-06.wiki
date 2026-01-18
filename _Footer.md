@@ -20,9 +20,7 @@ Conveyer belt
 
 6.2.1 3D PARTS
 
-Rectangular Box
 
-![WhatsApp Image 2025-12-02 at 1 18 45 PM (1)](https://github.com/user-attachments/assets/d63afb84-db6e-49d5-aeb9-7bae54037c23)
 
 DC Motor
 
