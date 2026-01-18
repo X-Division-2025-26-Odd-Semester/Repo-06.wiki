@@ -2,7 +2,7 @@
 
 Wheels attached to sticks6.1 2D Sketches of all part
 
-Rectangular Box
+
 
 
 
