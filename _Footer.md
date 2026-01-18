@@ -46,7 +46,8 @@ slider
 
 6.3 Circuit Diagram
 
-<img width="1325" height="729" alt="image" src="https://github.com/user-attachments/assets/df371fab-a5d9-4c5a-8c5b-145d809c0817" />
+<img width="848" height="713" alt="image" src="https://github.com/user-attachments/assets/45f07b5a-e9cd-4695-844d-046be79eb946" />
+
 
 
 6.4 Flow Chart 
